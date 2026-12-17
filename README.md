@@ -3,7 +3,7 @@
  <div align=center>
 <table> <tr> <td width="65%" valign="middle">
   <div align=center>
-───────༺☆༻─────── <br>
+───────༺☆༻──────── <br>
 Nexxius¹ ₊⊹ Zuka² <br>
 They ⋆ He ⋆ It <br>
 Adult◞ 21 <br>
@@ -11,7 +11,7 @@ Artist ₊⊹ Writer <br>
 ✧ Multifandom⸝⸝ <br>
     
 [prnscc](https://pronouns.cc/@Nexxius) 4 more  ๋࣭⭑ <br>
-───────༺☆༻───────
+───────༺☆༻────────
     </div>
 </td> </tr> </table>
 placeholder art over there >>
