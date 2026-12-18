@@ -33,7 +33,8 @@ placeholder art over there >>
 ⋆ DNC my characters⸝ Ask for insp preferably <br>
 ⋆ No c+h unless friends + friends of friends <br>
 ⋆ No ships or roleplays please <br>
-⋆ Ask to cover preferably but idrc
+⋆ Ask to cover preferably but idrc <br>
+⋆ Idc if you touch me but no kisses if idk you
 </details>
 
 <details><summary>₊⊹ Simple DNI  ๋࣭⭑</summary>
@@ -41,6 +42,6 @@ placeholder art over there >>
 ⋆ [Basic DNI](https://basic-dfi-criteria.carrd.co/) <br>
 ⋆ Anyone under 16-17 <br>
 ⋆ Toxic / problematic fandom <br>
-⋆ Anyone hyper-religious <br>
+⋆ Hyper-religious people <br>
 ⋆ Ragebaiters.
 </details>
