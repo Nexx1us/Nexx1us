@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/Nexx1us/Image-Stache/blob/main/Zuka-Chibi-Ref-whiteboarder.png?raw=true" width=200 alt="image"/>
+<img align="left" alt="Zuka-Chibi-Ref-whiteboarder" src="https://github.com/user-attachments/assets/509028d7-eff9-4095-86be-1715bac06275" width=200 height=540 alt="image"/>
 
  <div align=center>
 <table> <tr> <td width="65%" valign="middle">
