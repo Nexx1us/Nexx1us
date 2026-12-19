@@ -1,4 +1,4 @@
-<img align="right" src="https://media.discordapp.net/attachments/1582133934161002687/1583639053889179739/Zuka-Chibi-Ref-whiteboarder.png?ex=6b271e4d&is=6b25cccd&hm=92825edc838e8deaca2bd50f3d3b71ad031885dd159ccac823d3765f3cb2f13e&format=webp&quality=lossless&width=379&height=1024" width=200 alt="image"/>
+<img align="left" src="https://media.discordapp.net/attachments/1582133934161002687/1583639053889179739/Zuka-Chibi-Ref-whiteboarder.png?ex=6b271e4d&is=6b25cccd&hm=92825edc838e8deaca2bd50f3d3b71ad031885dd159ccac823d3765f3cb2f13e&format=webp&quality=lossless&width=379&height=1024" width=200 alt="image"/>
  <div align=center>
   <div align=center>
 <table> <tr> <td width="65%" valign="middle">
