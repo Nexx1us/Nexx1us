@@ -1,4 +1,4 @@
-<img align="left" alt="Zuka-Chibi-Ref-whiteboarder" src="https://github.com/user-attachments/assets/509028d7-eff9-4095-86be-1715bac06275" width=200 height=540 alt="image"/>
+<img align="right" alt="Zuka-Chibi-Ref-whiteboarder" src="https://github.com/user-attachments/assets/509028d7-eff9-4095-86be-1715bac06275" width=200 alt="image"/>
 
  <div align=center>
 <table> <tr> <td width="65%" valign="middle">
@@ -41,4 +41,7 @@ Artist ₊⊹ Writer <br>
 </details>
 
 **✧ Thanks for reading .ᐟ**
+
+[<img width="100" alt="tumblr_f4ae62e430ff016a3ca07c629a33ee6f_248ee6c1_400" src="https://github.com/user-attachments/assets/8a3f6b08-33ee-40cd-b179-4b8b907ffa50" />](https://www.tumblr.com/hookb8rblx/827879938841542656/zuka?source=share)
+
 </div>
